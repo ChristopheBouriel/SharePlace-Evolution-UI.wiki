@@ -49,4 +49,6 @@ Pour chaque publication ou commentaire, un bouton permet de modérer ou rétabli
 L'utilisateur est notifié en cas de commentaire sur l'une de ses publications. En cliquant dessus, il est amené directement à cette dernière et la notification disparait de la liste.  
 Il l'est également si l'un de ses commentaires ou l'une de ses publications a été modéré : la notification reste présente tant que l'élément n'a pas été effacé ou la modération levée.  
 
+-------------------------------
+
 Bien que s'efforçant d'être assez complète, cette "notice" n'est pas totalement détaillée, par exemple en ce qui concerne l'affichage des boutons et la navigation, réfléchie pour être suffisamment facile et intuitive, mais qu'il est difficile de décrire entièrement ici sans allonger et alourdir encore cette section. 
