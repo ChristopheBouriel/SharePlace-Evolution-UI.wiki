@@ -31,7 +31,7 @@ Les emojis sont acceptés dans le corps des messages et la rubrique "A propos de
 
 ## Profil :
 On y trouve évidemment les informations renseignées par l'utilisateur, avec sa photo de profil ou l'image par défaut, ainsi que la liste de toutes ses publications sous forme d'aperçu.  
-Depuis là on peut accéder à la liste des utilisateurs et aller à leur profil en cliquant sur leur nom, ou utiliser une fenêtre de recherche – nom exact d'utilisateur uniquement pour l'instant.  
+Depuis là on peut accéder à la liste des utilisateurs et aller à leur profil en cliquant sur leur nom, ou utiliser une fenêtre de recherche – avec suggestion de correspondances partielles et autocomplétion.
 Si l'on venait d'une publication, un bouton apparait pour y retourner directement.
 Si l'on consulte son propre profil, on peut l'éditer et accéder aux paramètres.
 ### Edition :
