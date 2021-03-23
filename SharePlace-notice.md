@@ -11,8 +11,9 @@ Ici, dans l'ordre chronologique, toutes les publications des utilisateurs avec :
 - un aperçu du texte
 - la photo de profil de l'auteur et son nom que l'on peut cliquer pour accéder au profil
 - la date et l'heure au format français
-- le nombre de commentaires et de "J'aime" s'il y en a : en cliquant dessus on affiche la publication également, mais la liste concernée est déjà affichée
 - un bouton pour la visualiser
+- le nombre de commentaires et de "J'aime" s'il y en a : en cliquant dessus on affiche la publication également, mais la liste concernée est déjà affichée
+
 
 ## Publication :
 En consultant une publication, on peut voir celle-ci et tous les commentaires la concernant.
