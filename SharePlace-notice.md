@@ -51,7 +51,7 @@ Lors de la connexion avec un profil "Modérateur", un bouton Admin apparait dans
 Pour chaque publication ou commentaire, un bouton permet de modérer ou rétablir : en cas de modération, l'élément concerné n'est pas effacé, mais le contenu n'est plus visible et remplacé par la mention "Contenu masqué suite à modération". Si c'est une publication, elle restera dans la liste mais ne sera plus accessible, sauf pour l'auteur ou le modérateur – le fait que celui-ci ne puisse les effacer ou supprimer un compte est un choix de conception.
 
 ## Notifications :
-L'utilisateur est notifié en cas de commentaire sur l'une de ses publications. En cliquant dessus, il est amené directement à cette dernière et la notification disparait de la liste.  
+L'utilisateur est notifié en cas de commentaire ou de like sur l'une de ses publications. En cliquant dessus, il est amené directement à cette dernière et la notification disparait de la liste.  
 Il l'est également si l'un de ses commentaires ou l'une de ses publications a été modéré : la notification reste présente tant que l'élément n'a pas été effacé ou la modération levée.  
 
 -------------------------------
