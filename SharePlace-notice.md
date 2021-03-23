@@ -25,7 +25,7 @@ Pour la publication, on a :
 - si elle a été modifiée – en cliquant sur cette mention on verra s'afficher la date et l'heure de la dernière modification
 - si l'on est l'auteur, un bouton pour modifier et un pour supprimer – demandant confirmation par la suite
 - un petit panneau de boutons pour : commenter, retourner à la liste, voir le profil ou, si l'on est l'auteur, éditer la publication
-- le nombre de "J'aime" et de commentaires : s'il y en a, la liste concernée s'affiche et disparait alternativement à chaque clic
+- le nombre de "J'aime" et de commentaires : s'il y en a, la liste concernée s'affiche et disparait alternativement à chaque clic, et en cliquant les noms on peut consulter le profil puis revenir directement à la publication
 
 Pour chacun des commentaires, on a :
 - la photo de profil de l'auteur et son nom que l'on peut cliquer pour accéder au profil
