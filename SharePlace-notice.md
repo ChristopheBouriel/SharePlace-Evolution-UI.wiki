@@ -13,6 +13,7 @@ Ici, dans l'ordre chronologique, toutes les publications des utilisateurs avec :
 - la date et l'heure au format français
 - un bouton pour la visualiser (en utilisant le bouton de retour à la liste de celle-ci, on reviendra à son niveau)
 - le nombre de commentaires et de "J'aime" s'il y en a : en cliquant dessus on affiche la publication également, mais la liste concernée est déjà affichée
+
 En cliquant sur le bouton "Liste" du menu, on revient toujours au sommet de cette dernière.
 
 
